@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login + CRUD</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section id="loginView" class="auth-panel">
+        <div>
+          <p class="eyebrow">Centro educativo</p>
+          <h1>Login + CRUD</h1>
+          <p class="muted">Ingresa con tus credenciales y administra productos.</p>
+        </div>
+
+        <form id="loginForm" class="form">
+          <label>
+            Correo
+            <input name="email" type="email" value="ximena@gmail.com" required>
+          </label>
+          <label>
+            Contrasena
+            <input name="password" type="password" value="ximenita" required>
+          </label>
+          <button type="submit">Entrar</button>
+          <p id="loginMessage" class="message"></p>
+        </form>
+      </section>
+
+      <section id="appView" class="app-panel hidden">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Panel</p>
+            <h1>Productos</h1>
+            <p id="userLabel" class="muted"></p>
+            <p id="backendLabel" class="backend-label"></p>
+          </div>
+          <button id="logoutButton" class="secondary" type="button">Salir</button>
+        </header>
+
+        <section class="content-grid">
+          <form id="productForm" class="form card">
+            <h2 id="formTitle">Nuevo producto</h2>
+            <input name="id" type="hidden">
+            <label>
+              Nombre
+              <input name="name" type="text" placeholder="Nombre del producto" required>
+            </label>
+            <label>
+              Descripcion
+              <textarea name="description" rows="3" placeholder="Detalle breve"></textarea>
+            </label>
+            <div class="form-row">
+              <label>
+                Precio
+                <input name="price" type="number" min="0" step="0.01" required>
+              </label>
+              <label>
+                Stock
+                <input name="stock" type="number" min="0" step="1" required>
+              </label>
+            </div>
+            <div class="actions">
+              <button type="submit">Guardar</button>
+              <button id="cancelEditButton" class="secondary hidden" type="button">Cancelar</button>
+            </div>
+            <p id="productMessage" class="message"></p>
+          </form>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Nombre</th>
+                  <th>Descripcion</th>
+                  <th>Precio</th>
+                  <th>Stock</th>
+                  <th>Acciones</th>
+                </tr>
+              </thead>
+              <tbody id="productsTable"></tbody>
+            </table>
+            <p id="emptyState" class="empty hidden">No hay productos registrados.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

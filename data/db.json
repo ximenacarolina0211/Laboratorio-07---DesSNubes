@@ -1,0 +1,31 @@
+{
+  "users": [
+    {
+      "id": "6be64aa5-f04b-4b14-bdf1-f7042606181a",
+      "name": "Administrador",
+      "email": "admin@example.com",
+      "password": "03f6925b8f6a8af7a6ce8ca8c85409db:56021a781f5f0cead37a06b62dfe9664d3cb5208c211eaf1896e554518a34f1806a1b76780ee0fc39737161e618a556c82977d664e882e344250c696d50cd89d",
+      "createdAt": "2026-04-29T17:41:39.977Z",
+      "updatedAt": "2026-04-29T17:41:39.977Z"
+    },
+    {
+      "id": "1883370a-9b7d-4372-8579-f2eb59be803b",
+      "name": "Ximena",
+      "email": "ximena@gmail.com",
+      "password": "d4fa86e11850002250ee7737302005d8:21ff59284235556dcbc2626a1592e350c0c0810a315768792a115fdb17d8851f439e80e3b903e6b47c48b7a333104ff2549033bb73b292dc4cfcee08da0a60e7",
+      "createdAt": "2026-04-29T18:35:00.000Z",
+      "updatedAt": "2026-04-29T18:35:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "ac57f484-16cc-4619-a81b-c04222cd8ee5",
+      "name": "Laptop",
+      "description": "Equipo de trabajo",
+      "price": 2500,
+      "stock": 8,
+      "createdAt": "2026-04-29T17:41:39.977Z",
+      "updatedAt": "2026-04-29T17:41:39.977Z"
+    }
+  ]
+}
